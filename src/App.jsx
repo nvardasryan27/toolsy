@@ -17,6 +17,8 @@ import ToolPage from "./pages/ToolPage";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/Terms";
 
+import AnalyticsTracker from "./components/AnalyticsTracker";
+
 function AppContent() {
   const { language, changeLanguage } = useLanguage();
   const t = translations[language];
@@ -38,6 +40,7 @@ function AppContent() {
 
   return (
     <div className="app">
+      <AnalyticsTracker />
       <Header
         t={t}
         language={language}
